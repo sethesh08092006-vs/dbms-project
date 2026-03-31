@@ -1,0 +1,31 @@
+{
+  "name": "customer-service-portal",
+  "version": "1.0.0",
+  "description": "Web-based Customer Service Portal with customer and admin dashboards using Node.js, Express, MySQL, and JWT authentication.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "customer-service",
+    "portal",
+    "nodejs",
+    "express",
+    "mysql",
+    "jwt"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
